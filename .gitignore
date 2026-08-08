@@ -1,0 +1,24 @@
+# ---- IDE / 缓存 ----
+.idea/
+.vscode/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# ---- 训练产物(可再生成) ----
+runs/
+outputs/
+
+# ---- 模型权重(体积大,可从训练/下载获得) ----
+*.pt
+
+# ---- 数据集(体积大,自行管理;保留配置文件) ----
+data/
+!data/data.yaml
+
+# ---- 视频素材 ----
+assets/videos/
+*.mp4
+
+# ---- Ultralytics 缓存 ----
+labels.cache
