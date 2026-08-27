@@ -95,8 +95,8 @@ Yolo-DeepSort-FishDetected/
 
 ```bash
 # Conda（推荐，含 GPU 训练）
-conda create -n fish-detect python=3.12
-conda activate fish-detect
+conda create -n workspace python=3.12
+conda activate workspace
 pip install -r requirements.txt
 
 # PyTorch 需单独装 CUDA 版（清华镜像无 nvidia channel）
